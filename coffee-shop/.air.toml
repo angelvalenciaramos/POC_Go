@@ -1,0 +1,15 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  # Build the project into a temporary executable (Windows-friendly)
+  cmd = "go build -o tmp/main.exe ."
+  entrypoint = "tmp/main.exe"
+  include_ext = ["go", "tpl", "tmpl", "html", "css", "js"]
+  exclude_dir = ["tmp", "vendor", ".git"]
+
+[log]
+  time = true
+
+[color]
+  main = "yellow"
